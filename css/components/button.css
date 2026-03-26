@@ -1,0 +1,10 @@
+.btn-black {
+  background-color: black;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 4px;
+}
+
+.btn-black:hover {
+  background-color: #333;
+}
